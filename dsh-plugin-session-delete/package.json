@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Delete stored DSH sessions from the sidebar context menu.",
+  "description": "Delete DSH sessions into a 30-day recycle bin from the sidebar.",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
