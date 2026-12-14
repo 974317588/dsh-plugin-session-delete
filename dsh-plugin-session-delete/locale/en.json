@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session delete",
+    "description": "Adds a \"Delete session\" action to the sidebar session context menu. Deleted sessions move to a recycle bin kept for 30 days: the recycle-bin entry at the bottom of the sidebar restores or permanently deletes them, and expiry is automatic. A session that is still running cannot be unloaded; it is queued and moved as soon as it stops."
+  }
+}
