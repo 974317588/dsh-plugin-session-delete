@@ -1,4 +1,4 @@
-# Session delete (@local/dsh-plugin-session-delete)
+# Session recycle bin (dsh-plugin-session-trash)
 
 Adds a **Delete session** action to the sidebar session right-click menu, backed by a
 **30-day recycle bin** shown at the bottom of the sidebar.

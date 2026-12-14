@@ -1,2 +1,6 @@
 .ptc-repl-*.js
 node_modules/
+*.tgz
+xfind.cjs
+xctx.cjs
+xwalk.cjs

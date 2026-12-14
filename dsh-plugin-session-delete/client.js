@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-plugin-session-delete',
+  id: 'dsh-plugin-session-trash',
   factory(require) {
     const React = require('react');
     const NS = 'session-delete';

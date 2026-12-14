@@ -1,9 +1,31 @@
 {
-  "name": "@local/dsh-plugin-session-delete",
-  "version": "0.1.0",
-  "private": true,
+  "name": "dsh-plugin-session-trash",
+  "version": "1.0.0",
   "type": "module",
-  "description": "Delete DSH sessions into a 30-day recycle bin from the sidebar.",
+  "description": "Delete DSH sessions into a 30-day recycle bin from the sidebar: context menu delete, restore, purge and expiry.",
+  "license": "MIT",
+  "author": "974317588 <9743117588@qq.com>",
+  "homepage": "https://github.com/974317588/dsh-plugin-session-delete#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/974317588/dsh-plugin-session-delete.git",
+    "directory": "dsh-plugin-session-delete"
+  },
+  "bugs": {
+    "url": "https://github.com/974317588/dsh-plugin-session-delete/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "session",
+    "delete",
+    "recycle-bin"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -16,8 +38,7 @@
     "cordis.patch.yml",
     "locale/en.json",
     "locale/zh.json",
-    "icon.svg",
-    "README.md"
+    "icon.svg"
   ],
   "dsh": {
     "bundle": {

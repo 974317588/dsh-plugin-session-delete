@@ -2,7 +2,7 @@
 
 给 DeepSeek Harness（DSH）Web GUI 加一套「删除会话」能力：右键菜单里删掉一个会话，它先进回收站，30 天内随时可以恢复，到期自动清除。
 
-- 插件包名：`@local/dsh-plugin-session-delete`
+- 插件包名：`dsh-plugin-session-trash`（仓库名 `dsh-plugin-session-delete`）
 - Cordis 条目 id：`session-delete`（安装后的 entryId 为 `include:session-delete`）
 - 适用：DSH 0.3.x，`platform: web` 客户端
 
@@ -31,7 +31,7 @@ plugin_manager install_bundle target="E:\path\to\dsh-plugin-session-delete"
 ```
 
 装好后 `list_bundles` 会显示 `source: link:E:\path\to\dsh-plugin-session-delete`，`list_plugins` 能看到
-`{ entryId: 'include:session-delete', moduleName: '@local/dsh-plugin-session-delete', enabled: true, fiberPhase: 'active' }`。
+`{ entryId: 'include:session-delete', moduleName: 'dsh-plugin-session-trash', enabled: true, fiberPhase: 'active' }`。
 
 ### 方式二：手工注册
 
@@ -40,7 +40,7 @@ plugin_manager install_bundle target="E:\path\to\dsh-plugin-session-delete"
 ```yaml
 - insert:
     - id: session-delete
-      name: '@local/dsh-plugin-session-delete'
+      name: 'dsh-plugin-session-trash'
 ```
 
 改完代码后需要让 profile 重新组装才会加载新版本；用 `plugin_manager` 把该插件 `enabled` 置 `false` 再置 `true` 是最省事的热重载方式（target 要用 entryId，例如 `include:session-delete`）。

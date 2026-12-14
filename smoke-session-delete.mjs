@@ -175,7 +175,7 @@ console.log('host ok');
 let spec;
 globalThis.window = { __ModuleLoader__: { load: (loaded) => { spec = loaded; } } };
 await import(pathToFileURL(path.join(DIR, 'client.js')).href);
-assert.equal(spec.id, '@local/dsh-plugin-session-delete');
+assert.equal(spec.id, 'dsh-plugin-session-trash');
 
 const required = [];
 const reactStub = {
